@@ -42,6 +42,7 @@
 | [1943-describe-the-painting](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/1943-describe-the-painting) |
 | [1991-find-the-middle-index-in-array](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/2381-shifting-letters-ii) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -372,6 +373,7 @@
 | [1854-maximum-population-year](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/1854-maximum-population-year) |
 | [1943-describe-the-painting](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/1943-describe-the-painting) |
 | [1991-find-the-middle-index-in-array](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/1991-find-the-middle-index-in-array) |
+| [2256-minimum-average-difference](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/2256-minimum-average-difference) |
 | [2381-shifting-letters-ii](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/2381-shifting-letters-ii) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2485-find-the-pivot-integer](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/2485-find-the-pivot-integer) |

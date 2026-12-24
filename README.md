@@ -247,6 +247,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0371-sum-of-two-integers) |
 | [0528-random-pick-with-weight](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0528-random-pick-with-weight) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0628-maximum-product-of-three-numbers) |
@@ -447,4 +448,8 @@
 |  |
 | ------- |
 | [0528-random-pick-with-weight](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0528-random-pick-with-weight) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

@@ -7,6 +7,7 @@
 | [0056-merge-intervals](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
+| [0169-majority-element](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0239-sliding-window-maximum) |
@@ -75,6 +76,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0056-merge-intervals) |
+| [0169-majority-element](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -101,12 +103,14 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0169-majority-element) |
 | [1051-height-checker](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/1051-height-checker) |
 | [1854-maximum-population-year](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/1854-maximum-population-year) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0409-longest-palindrome](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0409-longest-palindrome) |
 | [0500-keyboard-row](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0500-keyboard-row) |
@@ -369,6 +373,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 ## Quickselect
@@ -452,4 +457,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0319-bulb-switcher) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

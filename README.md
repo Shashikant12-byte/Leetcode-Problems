@@ -289,6 +289,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0278-first-bad-version) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0456-132-pattern](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0456-132-pattern) |
 | [0528-random-pick-with-weight](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0528-random-pick-with-weight) |
@@ -471,4 +472,8 @@
 | ------- |
 | [0169-majority-element](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

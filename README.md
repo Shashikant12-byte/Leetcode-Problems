@@ -8,6 +8,7 @@
 | [0056-merge-intervals](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
+| [0152-maximum-product-subarray](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
@@ -230,6 +231,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0152-maximum-product-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0813-largest-sum-of-averages](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0813-largest-sum-of-averages) |
 | [0877-stone-game](https://github.com/Shashikant12-byte/Leetcode-Problems/tree/master/0877-stone-game) |
